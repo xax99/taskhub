@@ -1,0 +1,21 @@
+.task-item {
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 8px; /* espacio entre items */
+  background-color: #CBCBCB; /* opcional: fondo blanco para cada item */
+}
+
+.task-title {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.task-due {
+  font-size: 14px;
+  color: #333;
+  margin-left: 16px; /* indentación */
+  margin-top: 4px; /* pequeño espacio sobre el due */
+}

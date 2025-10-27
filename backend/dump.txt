@@ -1,0 +1,28 @@
+const tasks = [
+        {
+            title: "Comprar pan",
+            due: "2025-10-26T12:00:00.000Z",
+            createdAt: new Date().toISOString(),
+        },
+        {
+            title: "Hacer ejercicio",
+            createdAt: new Date().toISOString(),
+        },
+        {
+            title: "Estudiar TypeScript",
+            due: "2025-10-27T18:00:00.000Z",
+            createdAt: new Date().toISOString(),
+        },
+    ]
+
+app.get("/api/tasks", (req, res) => {
+  const q = (req.query.q as string)?.toLowerCase()
+
+  let filteredTasks = tasks;
+
+  if (q) {
+    filteredTasks = tasks.filter(task => task.title.toLowerCase().includes(q))
+  }
+
+  res.json(filteredTasks);
+});

@@ -1,0 +1,26 @@
+/* src/App.css */
+
+.app-container {
+  max-width: 400px;        /* ancho fijo de la barra */
+  padding: 16px;
+  background-color: #B7B89F; /* color de la barra */
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+
+  margin: 16px auto 0 auto; /* margen arriba 16px, auto horizontal -> centra */
+  display: flex;
+  flex-direction: column;
+  align-items: center;      /* centra contenido interno horizontalmente */
+}
+
+.app-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: black;
+}
+
+.task-list-container {
+  width: 100%;         
+}

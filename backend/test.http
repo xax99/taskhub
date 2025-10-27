@@ -1,0 +1,15 @@
+###
+
+POST http://localhost:3001/api/tasks
+Content-Type: application/json
+
+{
+    "title": "aprender typescript"
+}
+###
+
+GET http://localhost:3001/api/tasks?q=pa
+
+###
+
+GET http://localhost:3001/api/tasks

@@ -1,0 +1,8 @@
+/* src/components/TaskList.css */
+
+.task-list {
+  background-color: #B7B89F; 
+  padding: 16px;
+  border-radius: 8px;
+  list-style: none; 
+}
